@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 *.pyo
 data/
+!docs/data/
 logs/
 debug/
 user_data/
