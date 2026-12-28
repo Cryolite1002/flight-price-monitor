@@ -10,6 +10,8 @@ routes:
     to_name: 昆明
     dates:
       - "2027-01-20"
+      - "2027-01-21"
+      - "2027-01-22"
     alert_threshold: 500        # 低于此价触发提醒（元，0 表示不启用）
 
   - from: KMG
@@ -17,7 +19,8 @@ routes:
     to: SZX
     to_name: 深圳
     dates:
-      - "2027-01-21"
+      - "2027-01-24"
+      - "2027-01-25"
     alert_threshold: 1000
 
 # 监控的平台（可选: ctrip, fliggy, tongcheng, qunar, tuniu）
