@@ -1,0 +1,202 @@
+{
+  "ok": true,
+  "data": {
+    "query": {
+      "from": {
+        "code": "SZX",
+        "name": "SZX"
+      },
+      "to": {
+        "code": "SZX",
+        "name": "SZX"
+      },
+      "depart_dates": [
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22"
+      ],
+      "return_dates": [
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22"
+      ],
+      "platforms": [
+        "tongcheng"
+      ],
+      "threshold": 0,
+      "query_time": "2026-12-28 14:49:36"
+    },
+    "results": [
+      {
+        "platform": "tongcheng",
+        "from": "SZX",
+        "to": "KMG",
+        "date": "2027-01-20",
+        "price": 640.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-28 14:47:17"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "SZX",
+        "to": "KMG",
+        "date": "2027-01-21",
+        "price": 690.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-28 14:47:36"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "SZX",
+        "to": "KMG",
+        "date": "2027-01-22",
+        "price": 780.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-28 14:48:02"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "KMG",
+        "to": "SZX",
+        "date": "2027-01-24",
+        "price": 302.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-28 14:49:08"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "KMG",
+        "to": "SZX",
+        "date": "2027-01-25",
+        "price": 302.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-28 14:49:36"
+      }
+    ],
+    "summary": [
+      {
+        "from": "KMG",
+        "to": "SZX",
+        "date": "2027-01-24",
+        "per_platform": {
+          "tongcheng": 302.0
+        },
+        "min_price": 302.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "KMG",
+        "to": "SZX",
+        "date": "2027-01-25",
+        "per_platform": {
+          "tongcheng": 302.0
+        },
+        "min_price": 302.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "SZX",
+        "to": "KMG",
+        "date": "2027-01-20",
+        "per_platform": {
+          "tongcheng": 640.0
+        },
+        "min_price": 640.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "SZX",
+        "to": "KMG",
+        "date": "2027-01-21",
+        "per_platform": {
+          "tongcheng": 690.0
+        },
+        "min_price": 690.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "SZX",
+        "to": "KMG",
+        "date": "2027-01-22",
+        "per_platform": {
+          "tongcheng": 780.0
+        },
+        "min_price": 780.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      }
+    ],
+    "trend": {
+      "2027-01-20": {
+        "tongcheng": [
+          {
+            "t": "2026-12-28 14:47:17",
+            "v": 640.0
+          }
+        ]
+      },
+      "2027-01-21": {
+        "tongcheng": [
+          {
+            "t": "2026-12-28 14:47:36",
+            "v": 690.0
+          }
+        ]
+      },
+      "2027-01-22": {
+        "tongcheng": [
+          {
+            "t": "2026-12-28 14:48:02",
+            "v": 780.0
+          }
+        ]
+      },
+      "2027-01-24": {
+        "tongcheng": [
+          {
+            "t": "2026-12-28 14:49:08",
+            "v": 302.0
+          }
+        ]
+      },
+      "2027-01-25": {
+        "tongcheng": [
+          {
+            "t": "2026-12-28 14:49:36",
+            "v": 302.0
+          }
+        ]
+      }
+    },
+    "generated_at": "2026-12-28T14:49:49.354323Z"
+  }
+}
