@@ -6,6 +6,15 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 
+CITY_NAMES = {
+    "BJS": "北京", "PEK": "北京", "SHA": "上海", "PVG": "上海",
+    "SZX": "深圳", "KMG": "昆明", "CAN": "广州", "HGH": "杭州",
+    "CTU": "成都", "SIA": "西安", "CKG": "重庆", "NKG": "南京",
+    "WUH": "武汉", "CSX": "长沙", "XMN": "厦门", "SYX": "三亚",
+    "LZO": "泸州",
+}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default="data/prices.db")
@@ -72,12 +81,17 @@ def main():
         print("No results in latest window")
         return
 
-    # 从 summary 推断 query 信息
-    from_codes = list({s["from"] for s in summary})
-    to_codes   = list({s["to"]   for s in summary})
+    # 按抓取顺序恢复行程：第一条航线是去程，其反向航线是回程。
+    # 不能从 set 取城市代码，否则往返行程的起点/终点可能随机颠倒。
+    route_order = []
+    for r in results:
+        pair = (r["from"], r["to"])
+        if pair not in route_order:
+            route_order.append(pair)
+    from_code, to_code = route_order[0]
     platforms  = sorted({r["platform"] for r in results})
-    depart_dates = sorted({s["date"] for s in summary if s["from"] == from_codes[0]})
-    return_dates = sorted({s["date"] for s in summary if s["from"] == to_codes[0]}) if len(to_codes) > 1 else []
+    depart_dates = sorted({s["date"] for s in summary if (s["from"], s["to"]) == (from_code, to_code)})
+    return_dates = sorted({s["date"] for s in summary if (s["from"], s["to"]) == (to_code, from_code)})
 
     # 历史 trend_data
     trend: dict = {}
@@ -88,8 +102,8 @@ def main():
         "ok": True,
         "data": {
             "query": {
-                "from": {"code": from_codes[0], "name": from_codes[0]},
-                "to":   {"code": to_codes[0],   "name": to_codes[0]},
+                "from": {"code": from_code, "name": CITY_NAMES.get(from_code, from_code)},
+                "to":   {"code": to_code,   "name": CITY_NAMES.get(to_code, to_code)},
                 "depart_dates": depart_dates,
                 "return_dates": return_dates,
                 "platforms": platforms,
